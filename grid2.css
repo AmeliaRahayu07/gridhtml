@@ -1,0 +1,39 @@
+/*Mobile First 1 kolom 12 baris*/
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: 150px;
+    gap: 20px;
+}
+
+.box {
+    border: 1px solid rgb(248, 204, 204);
+    background-color:lightpink;
+    display: flex;
+    justify-content: center;
+}
+/*Tablet 2 kolom 6 baris*/
+@media screen and
+(min-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 150px);
+    }
+    .box
+    {
+        background-color: rgb(231, 155, 216);
+    }
+
+    /* Laptop4 kolom 3 baris */
+@media screen and (min-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(6, 150px);
+    }
+
+    .box {
+        background-color: rgb(228, 85, 200);
+    }
+}
+    
+}
